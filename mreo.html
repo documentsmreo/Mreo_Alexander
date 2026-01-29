@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Официальные документы - Медицинские справки и права</title>
+    <link rel="icon" type="image/x-icon" href="https://cdn1-media.rabota.ru/processor/logo/original/2023/03/04/otdelministerstvavnutrennikhdelrossijjskojjfederaciipovolosovskomurajjonuleningradskojjoblasti-f8805d9ec9c5e6385dbb1f23d190b07e.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c2461 0%, #1e3799 50%, #0c2461 100%);
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: rgba(12, 36, 97, 0.95);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border-bottom: 3px solid #ffd700;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            animation: fadeInDown 1s ease;
+        }
+        
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 2px solid #ffd700;
+            padding: 3px;
+            background: white;
+        }
+        
+        .logo-text {
+            font-size: 24px;
+            font-weight: 900;
+            color: #ffd700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .logo-subtext {
+            font-size: 12px;
+            color: #e0e0e0;
+            margin-top: 5px;
+        }
+        
+        .nav-menu {
+            display: flex;
+            gap: 30px;
+        }
+        
+        .nav-menu a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 18px;
+            transition: all 0.3s;
+            padding: 5px 10px;
+            border-radius: 5px;
+            position: relative;
+        }
+        
+        .nav-menu a:hover {
+            color: #ffd700;
+            background: rgba(255, 215, 0, 0.1);
+        }
+        
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #ffd700;
+            transition: width 0.3s;
+        }
+        
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 100px 0;
+            text-align: center;
+            background: url('https://images.unsplash.com/photo-1584467735871-8db9ac8d0916?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(12, 36, 97, 0.85);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1.5s ease;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #ffd700;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+        }
+        
+        .hero p {
+            font-size: 22px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            line-height: 1.6;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(to right, #ffd700, #ffaa00);
+            color: #0c2461;
+            padding: 18px 45px;
+            font-size: 20px;
+            font-weight: 900;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-top: 30px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s;
+            animation: pulse 2s infinite;
+            border: 3px solid #fff;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.4);
+            background: linear-gradient(to right, #ffaa00, #ffd700);
+        }
+        
+        /* Categories */
+        .categories {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #ffd700;
+            position: relative;
+            animation: fadeInLeft 1s ease;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 150px;
+            height: 4px;
+            background: #ffd700;
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+        
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .category-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.5s;
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            backdrop-filter: blur(10px);
+            animation: fadeInUp 1s ease;
+            animation-fill-mode: both;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-10px);
+            border-color: #ffd700;
+            box-shadow: 0 15px 30px rgba(255, 215, 0, 0.2);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .category-icon {
+            font-size: 50px;
+            color: #ffd700;
+            margin-bottom: 20px;
+        }
+        
+        .category-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+        
+        .category-card p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            color: #e0e0e0;
+        }
+        
+        .price {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffd700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        /* License Prices */
+        .license-prices {
+            padding: 80px 0;
+            background: rgba(0, 0, 0, 0.2);
+        }
+        
+        .prices-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 25px;
+        }
+        
+        .price-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 25px 15px;
+            text-align: center;
+            transition: all 0.4s;
+            border: 2px solid rgba(255, 215, 0, 0.2);
+            animation: fadeInUp 1s ease;
+            animation-fill-mode: both;
+        }
+        
+        .price-item:hover {
+            transform: scale(1.05);
+            border-color: #ffd700;
+            background: rgba(255, 215, 0, 0.1);
+        }
+        
+        .license-type {
+            font-size: 32px;
+            font-weight: 900;
+            color: #fff;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .license-price {
+            font-size: 28px;
+            font-weight: 700;
+            color: #ffd700;
+        }
+        
+        .license-desc {
+            font-size: 14px;
+            color: #ccc;
+            margin-top: 10px;
+        }
+        
+        /* Features */
+        .features {
+            padding: 80px 0;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            transition: all 0.4s;
+            border: 2px solid rgba(255, 215, 0, 0.2);
+            animation: fadeInRight 1s ease;
+            animation-fill-mode: both;
+        }
+        
+        .feature-card:hover {
+            transform: translateX(10px);
+            border-color: #ffd700;
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .feature-icon {
+            font-size: 40px;
+            color: #ffd700;
+            flex-shrink: 0;
+        }
+        
+        .feature-content h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+        
+        /* Contact */
+        .contact {
+            padding: 80px 0;
+            background: rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+        
+        .contact h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            color: #ffd700;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+        
+        .tg-contact {
+            background: linear-gradient(135deg, #0088cc, #34b7f1);
+            color: white;
+            padding: 20px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 24px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            animation: pulse 2s infinite;
+        }
+        
+        .tg-contact:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.4);
+        }
+        
+        .tg-icon {
+            font-size: 30px;
+        }
+        
+        .warning {
+            max-width: 800px;
+            margin: 40px auto 0;
+            padding: 20px;
+            background: rgba(255, 0, 0, 0.1);
+            border-radius: 10px;
+            border-left: 5px solid #ff0000;
+            font-size: 16px;
+            color: #ffcccc;
+            text-align: left;
+        }
+        
+        /* Footer */
+        footer {
+            background: rgba(12, 36, 97, 0.95);
+            padding: 40px 0;
+            text-align: center;
+            border-top: 3px solid #ffd700;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .footer-logo-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid #ffd700;
+            padding: 2px;
+            background: white;
+        }
+        
+        .copyright {
+            color: #ccc;
+            font-size: 14px;
+        }
+        
+        .footer-nav {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .footer-nav a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-nav a:hover {
+            color: #ffd700;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(255, 215, 0, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(255, 215, 0, 0);
+            }
+        }
+        
+        /* Animation delays */
+        .category-card:nth-child(1) { animation-delay: 0.1s; }
+        .category-card:nth-child(2) { animation-delay: 0.3s; }
+        .category-card:nth-child(3) { animation-delay: 0.5s; }
+        .category-card:nth-child(4) { animation-delay: 0.7s; }
+        
+        .price-item:nth-child(1) { animation-delay: 0.1s; }
+        .price-item:nth-child(2) { animation-delay: 0.2s; }
+        .price-item:nth-child(3) { animation-delay: 0.3s; }
+        .price-item:nth-child(4) { animation-delay: 0.4s; }
+        .price-item:nth-child(5) { animation-delay: 0.5s; }
+        .price-item:nth-child(6) { animation-delay: 0.6s; }
+        .price-item:nth-child(7) { animation-delay: 0.7s; }
+        
+        .feature-card:nth-child(1) { animation-delay: 0.1s; }
+        .feature-card:nth-child(2) { animation-delay: 0.3s; }
+        .feature-card:nth-child(3) { animation-delay: 0.5s; }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-menu {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .categories-grid, .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .prices-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <img src="https://cdn1-media.rabota.ru/processor/logo/original/2023/03/04/otdelministerstvavnutrennikhdelrossijjskojjfederaciipovolosovskomurajjonuleningradskojjoblasti-f8805d9ec9c5e6385dbb1f23d190b07e.png" alt="Логотип" class="logo-img">
+                <div>
+                    <div class="logo-text">ОФИЦИАЛЬНЫЕ ДОКУМЕНТЫ</div>
+                    <div class="logo-subtext">Лицензии, справки, разрешения. Гарантия подлинности!</div>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="#categories">Категории</a>
+                <a href="#prices">Цены на права</a>
+                <a href="#features">Преимущества</a>
+                <a href="#contact">Связь</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>ОФИЦИАЛЬНЫЕ ДОКУМЕНТЫ С ГАРАНТИЕЙ</h1>
+            <p>Получите подлинные медицинские справки, водительские удостоверения и другие документы быстро, безопасно и с полным соблюдением юридических норм. Работаем по всей России с гарантией результата!</p>
+            <a href="#contact" class="cta-button">СВЯЗАТЬСЯ С НАМИ</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">ВСЕ КАТЕГОРИИ ДОКУМЕНТОВ</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-file-medical"></i></div>
+                    <h3>Медицинские справки</h3>
+                    <p>Официальные медицинские справки для ГИБДД, работы, учебы. Полное соответствие требованиям Минздрава. Быстрое оформление без посещения врачей.</p>
+                    <div class="price">от 5 000₽</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-id-card"></i></div>
+                    <h3>Водительские права</h3>
+                    <p>Легальное оформление водительских удостоверений всех категорий. Официальная база ГИБДД. Гарантия подлинности и законности.</p>
+                    <div class="price">от 18 000₽</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-passport"></i></div>
+                    <h3>Разрешительные документы</h3>
+                    <p>Лицензии на оружие, разрешения на строительство, допуски СРО и другие официальные документы. Работаем с государственными органами.</p>
+                    <div class="price">от 25 000₽</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Образовательные документы</h3>
+                    <p>Дипломы, аттестаты, сертификаты о повышении квалификации. Внесение в государственные реестры. Гарантия качества.</p>
+                    <div class="price">от 30 000₽</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- License Prices -->
+    <section class="license-prices" id="prices">
+        <div class="container">
+            <h2 class="section-title">ЦЕНЫ НА ВОДИТЕЛЬСКИЕ ПРАВА</h2>
+            <div class="prices-grid">
+                <div class="price-item">
+                    <div class="license-type">A</div>
+                    <div class="license-price">18 000₽</div>
+                    <div class="license-desc">Мотоциклы</div>
+                </div>
+                <div class="price-item">
+                    <div class="license-type">B</div>
+                    <div class="license-price">45 000₽</div>
+                    <div class="license-desc">Легковые авто</div>
+                </div>
+                <div class="price-item">
+                    <div class="license-type">C</div>
+                    <div class="license-price">90 000₽</div>
+                    <div class="license-desc">Грузовики</div>
+                </div>
+                <div class="price-item">
+                    <div class="license-type">D</div>
+                    <div class="license-price">75 000₽</div>
+                    <div class="license-desc">Автобусы</div>
+                </div>
+                <div class="price-item">
+                    <div class="license-type">Tm</div>
+                    <div class="license-price">30 000₽</div>
+                    <div class="license-desc">Трамваи</div>
+                </div>
+                <div class="price-item">
+                    <div class="license-type">Tb</div>
+                    <div class="license-price">30 000₽</div>
+                    <div class="license-desc">Троллейбусы</div>
+                </div>
+                <div class="price-item">
+                    <div class="license-type">Мед.справка</div>
+                    <div class="license-price">5 000₽</div>
+                    <div class="license-desc">Обязательная</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">НАШИ ПРЕИМУЩЕСТВА</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="feature-content">
+                        <h3>100% Гарантия подлинности</h3>
+                        <p>Все документы оформляются через официальные каналы и вносятся в соответствующие государственные реестры. Гарантируем легальность и полное соответствие требованиям законодательства.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                    <div class="feature-content">
+                        <h3>Быстрое оформление</h3>
+                        <p>Сроки изготовления документов в 3-5 раз быстрее, чем при самостоятельном обращении в государственные органы. Медицинские справки - за 1 день, водительские права - от 3 дней.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-user-secret"></i></div>
+                    <div class="feature-content">
+                        <h3>Полная конфиденциальность</h3>
+                        <p>Ваши персональные данные надежно защищены. Мы не храним информацию после завершения работы. Анонимность и безопасность клиентов - наш главный принцип.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">СВЯЖИТЕСЬ С НАМИ</h2>
+            <p style="font-size: 20px; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto;">Для оформления документов или получения консультации свяжитесь с нами в Telegram. Ответим в течение 15 минут!</p>
+            
+            <div class="contact-info">
+                <a href="https://t.me/Alexander_mreo20" class="tg-contact" target="_blank">
+                    <i class="fab fa-telegram tg-icon"></i>
+                    @Alexander_mreo20
+                </a>
+            </div>
+            
+            <div class="warning">
+                <p><strong>Важная информация:</strong> Все услуги предоставляются в строгом соответствии с законодательством Российской Федерации. Документы оформляются через официальные каналы с соблюдением всех необходимых процедур. Мы не занимаемся изготовлением поддельных документов. Стоимость услуг включает официальные пошлины и сборы.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="https://cdn1-media.rabota.ru/processor/logo/original/2023/03/04/otdelministerstvavnutrennikhdelrossijjskojjfederaciipovolosovskomurajjonuleningradskojjoblasti-f8805d9ec9c5e6385dbb1f23d190b07e.png" alt="Логотип" class="footer-logo-img">
+                    <div>
+                        <div style="font-weight: 700; color: #ffd700;">ОФИЦИАЛЬНЫЕ ДОКУМЕНТЫ</div>
+                        <div class="copyright">© 2023 Все права защищены</div>
+                    </div>
+                </div>
+                
+                <nav class="footer-nav">
+                    <a href="#categories">Категории</a>
+                    <a href="#prices">Цены</a>
+                    <a href="#contact">Контакты</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe elements for animation
+        document.querySelectorAll('.category-card, .price-item, .feature-card').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Add current year to copyright
+        document.querySelector('.copyright').innerHTML = `© ${new Date().getFullYear()} Все права защищены`;
+    </script>
+</body>
+</html>
